@@ -1,0 +1,16 @@
+[submodule "cmake/helpers"]
+	path = cmake/helpers
+	url = https://github.com/craftablescience/cmake-helpers
+[submodule "ext/argparse"]
+	path = ext/argparse
+	url = https://github.com/p-ranav/argparse
+[submodule "ext/lua"]
+	path = ext/lua
+	url = https://github.com/lua/lua
+	branch = v5.4
+[submodule "ext/sol2"]
+	path = ext/sol2
+	url = https://github.com/ThePhD/sol2
+[submodule "ext/sourcepp"]
+	path = ext/sourcepp
+	url = https://github.com/craftablescience/sourcepp
